@@ -56,4 +56,4 @@ Ou abra o `Focar.sln` no Visual Studio 2022 e pressione **F5**.
 
 ---
 
-<sub>🇺🇸 Focar is a Pomodoro timer for Windows built with C#, WPF, MVVM, Material Design and SQLite. It tracks focus and break cycles and keeps a local history report of your sessions.</sub>
+<sub>**English:** Focar is a Pomodoro timer for Windows built with C#, WPF, MVVM, Material Design and SQLite. It tracks focus and break cycles and keeps a local history report of your sessions.</sub>
